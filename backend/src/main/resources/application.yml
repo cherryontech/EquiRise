@@ -6,6 +6,7 @@ supabase:
   anon-key: ${SUPABASE_ANON_KEY}
 
 app:
+  public-url: ${APP_URL:http://localhost:5173}
   # Comma-separated browser origins allowed to call the API directly (not needed when using the Vercel rewrite)
   cors-origins: ${CORS_ORIGINS:http://localhost:5173}
   # true in production (HTTPS); false for local http://localhost

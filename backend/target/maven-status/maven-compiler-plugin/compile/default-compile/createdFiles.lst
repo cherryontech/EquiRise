@@ -1,3 +1,4 @@
+com/equirise/auth/GoogleAuthController.class
 com/equirise/auth/Dtos$LoginRequest.class
 com/equirise/auth/Dtos$ForgotPasswordRequest.class
 com/equirise/auth/Dtos$ErrorResponse.class
@@ -10,5 +11,6 @@ com/equirise/auth/Dtos.class
 com/equirise/config/WebConfig.class
 com/equirise/auth/Dtos$TokenResponse.class
 com/equirise/config/SupabaseProperties.class
+com/equirise/auth/SessionCookies.class
 com/equirise/EquiRiseApplication.class
 com/equirise/auth/Dtos$SessionResponse.class
